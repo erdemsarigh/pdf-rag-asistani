@@ -1,0 +1,7 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+# Uygulamada giriş ekranı yok, bu yüzden yalnızca bu bilgisayardan açılır.
+# Ağdaki kullanıcılara açmadan önce README'deki "Kullanıcılara açma" bölümüne bakın.
+address = "localhost"
